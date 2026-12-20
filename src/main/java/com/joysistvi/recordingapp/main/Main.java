@@ -38,7 +38,7 @@ public class Main {
         //deleteSong(28);
         //searchSongs("Updated Song");
         //viewArchivedSongs();
-        //archivedSong(25);
+        //archiveSong(25);
         //restoreSong(25);
 
         viewAlbumById(1);
@@ -488,7 +488,7 @@ public class Main {
         }
     }
 
-    static void archivedSong(int id) {
+    static void archiveSong(int id) {
 
         String query = "UPDATE songs SET is_archived = 1 WHERE id = ?";
 
