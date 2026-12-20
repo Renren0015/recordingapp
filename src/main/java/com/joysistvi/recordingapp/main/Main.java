@@ -17,11 +17,6 @@ public class Main {
 
     public static void main(String[] args) {
 
-        viewAllAlbums();
-        viewAllSongs();
-        viewArchivedAlbums();
-        viewArchivedSongs();
-
         //viewAllAlbums();
         //createAlbum("Test Album", 2026, 1);
         //updateAlbum(13, "Updated Album", 2026, 1);
@@ -44,7 +39,10 @@ public class Main {
         viewAlbumById(1);
         viewSongById(25);
 
-
+        viewAllAlbums();
+        viewAllSongs();
+        viewArchivedAlbums();
+        viewArchivedSongs();
 
     }
 
